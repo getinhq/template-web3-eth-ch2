@@ -1,0 +1,4 @@
+[
+  {"event":"Transfer","args":{"from":"0x1","to":"0x2","value":100}},
+  {"event":"Transfer","args":{"from":"0x2","to":"0x3","value":50}}
+]
